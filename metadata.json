@@ -1,0 +1,5 @@
+{
+  "name": "GastroPOS",
+  "description": "A high-performance restaurant Point of Sale system with real-time kitchen display and table management.",
+  "requestFramePermissions": []
+}
